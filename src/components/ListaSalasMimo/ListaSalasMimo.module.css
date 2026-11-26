@@ -1,0 +1,137 @@
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Botão Único de Leitura */
+.globalScanBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.25rem;
+  margin-bottom: 0.5rem;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #9a3412;
+  transition: transform 0.12s ease, filter 0.18s ease;
+}
+
+.globalScanBtn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #9a3412;
+}
+
+.globalScanBtn:disabled {
+  background: #16a34a;
+  box-shadow: 0 4px 0 #15803d;
+  cursor: default;
+}
+
+.listHeading {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #334155;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cardsStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Cards das salas em preto/escuro */
+.rowCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  box-shadow: 0 4px 0 #090d16;
+  color: #ffffff;
+}
+
+.rowCardVisited {
+  background: #0f172a;
+  border-color: #16a34a;
+  opacity: 0.85;
+}
+
+.leftContent {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.roomIconBox {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fb923c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rowCardVisited .roomIconBox {
+  background: rgba(22, 163, 74, 0.18);
+  color: #4ade80;
+}
+
+.roomTextGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.roomName {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.roomPoints {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #fbbf24;
+}
+
+.rowCardVisited .roomPoints {
+  color: #4ade80;
+}
+
+/* Indicador de status na direita */
+.statusIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconCompleted {
+  color: #4ade80;
+}
+
+.iconPending {
+  color: #475569;
+}
